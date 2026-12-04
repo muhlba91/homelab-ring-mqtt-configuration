@@ -57,7 +57,7 @@ function copy_configuration() {
   done
 
   echo "copying configuration..."
-  cp -rf "${SOURCE_PATH}"/configuration/* "${DATA_PATH}"/
+  cp -Rf "${SOURCE_PATH}"/configuration/* "${DATA_PATH}"/
 }
 #endregion
 
