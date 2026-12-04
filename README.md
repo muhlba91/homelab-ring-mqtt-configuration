@@ -16,7 +16,6 @@ The main configuration is located in [`configuration/config.json`](configuration
 
 The directory [`lifecycle`](lifecycle/) contains all lifecycle scripts:
 
-- `prepare.sh`: installs all custom and www components defined in [`components/custom_components.txt`](components/custom_components.txt) and [`components/www_components.txt`](components/www_components.txt)
 - `sops.sh`: encrypts or decrypts all necessary files (pass `e` for encryption, and `d` for decryption)
 - `backup_restore.sh`: checks if data exists and either backups or restores the configuration
 
