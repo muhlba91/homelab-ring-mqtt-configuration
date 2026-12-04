@@ -6,6 +6,6 @@ lockfile_platforms = ["macos-arm64", "linux-x64", "linux-arm64"]
 
 [tools]
 actionlint = "1.7.12"
-"npm:markdownlint-cli" = "0.50.1"
+rumdl = "0.3.10"
 sops = "3.13.3"
 shellcheck = "0.12.0"

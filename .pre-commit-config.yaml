@@ -43,8 +43,8 @@ repos:
         entry: actionlint
         language: system
         files: ^\.github/workflows/.*\.ya?ml$
-      - id: markdownlint
-        name: markdownlint
-        entry: markdownlint
+      - id: rumdl
+        name: rumdl
+        entry: mise exec -- rumdl check
         language: system
         types: [markdown]
